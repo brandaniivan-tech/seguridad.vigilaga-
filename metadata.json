@@ -1,0 +1,6 @@
+{
+  "name": "Seguridad Vigilaga",
+  "description": "Sitio web profesional de Seguridad Vigilaga, servicios de instalación de cámaras de vigilancia y electricidad domiciliaria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
